@@ -1,0 +1,56 @@
+html {
+  color: #222637;
+  background: white;
+}
+html[data-mode="dark"] {
+  color: #f5f6fc;
+  background: #191b24;
+}
+.reader-bar,
+.reader-notice {
+  max-width: 1240px;
+  margin: auto;
+  padding: 14px clamp(18px, 5.7vw, 72px);
+  font-size: 0.9em;
+}
+.reader-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.reader-bar button {
+  border: 1px solid #848895;
+  border-radius: 9px;
+  padding: 6px 1em;
+}
+.reader-bar a {
+  color: inherit;
+  opacity: 0;
+  pointer-events: none;
+}
+.reader-bar a:focus {
+  opacity: 1;
+  pointer-events: auto;
+}
+.reader-notice summary {
+  font-size: 0.9em;
+}
+.reader-notice p {
+  margin: 1em 0;
+}
+.reader-notice pre {
+  font-size: 0.88em;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media screen {
+  #contents .ch-column {
+    padding-top: clamp(18px, 2.5vw, 34px);
+  }
+}
+@media print {
+  .reader-notice,
+  .reader-bar {
+    display: none;
+  }
+}

@@ -1,0 +1,1 @@
+{"format":"charim/1","page":{"title":"Test Title","kicker":"","description":"","footer":"","theme":"iris","mode":"light","wide":true},"data":{"columns":[],"rows":[]},"filters":[],"blocks":[{"kind":"header","text":"Test Header","id":"b1"},{"kind":"body","text":"Hello, World!!","id":"b2"}]}

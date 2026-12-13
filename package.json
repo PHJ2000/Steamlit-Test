@@ -1,0 +1,33 @@
+{
+  "name": "charim-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CSV와 글로 만드는 독립형 Streamlit 앱과 대화형 보고서",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "tsc --noEmit && node tools/build.mjs",
+    "check": "tsc --noEmit && node tools/build.mjs --check",
+    "test": "npm run check && node --test work/tests/*.test.mjs && python3 -m unittest discover -s tests -p 'test_*.py'",
+    "browser": "node tests/browser.mjs",
+    "package": "npm test && python3 -m tools.package",
+    "native": "python3 -m unittest discover -s tests -p native.py && node tests/streamlit.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0",
+    "typescript": "7.0.2"
+  }
+}
